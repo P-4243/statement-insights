@@ -1,0 +1,31 @@
+# Dependencies
+node_modules/
+.pnp/
+.pnp.*
+
+# Build output and coverage
+dist/
+build/
+out/
+coverage/
+*.tsbuildinfo
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Local data: never commit real bank statements
+private-statements/
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
